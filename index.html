@@ -1,0 +1,6 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Replica Atlas</title><link rel="stylesheet" href="./style.css"></head>
+<body><main><header><h1>Replica Atlas</h1><p>Sketch a change in capacity. Review each slot before applying the plan.</p></header>
+<section class="sheet"><div class="settings"><label for="desired">Desired slots</label><output id="target" for="desired">2</output><input id="desired" type="range" min="0" max="6" value="2"><p id="current"></p></div>
+<div class="map"><h2>Proposed inventory</h2><ul id="slots"></ul><p id="summary" aria-live="polite"></p><button id="apply">Apply preview</button></div></section>
+<footer>Browser exercise · Refresh to reset. The companion Terraform lab stores real lifecycle records locally. <a href="https://github.com/Melvyncodes/infrastructure-as-code/blob/main/main.tf">Read the configuration ↗</a></footer></main><script type="module" src="./app.mjs"></script></body></html>

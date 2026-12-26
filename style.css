@@ -1,1 +1,11 @@
 *{box-sizing:border-box}body{margin:0;background:#eef1fb;color:#29214b;font:18px/1.55 Georgia,serif}main{max-width:1020px;margin:auto;padding:clamp(22px,6vw,72px)}h1{font-size:clamp(3rem,9vw,6.8rem);font-weight:400;letter-spacing:-.06em;line-height:1;margin:.2em 0}header p{max-width:38ch}.sheet{margin:32px 0;display:grid;grid-template-columns:minmax(160px,1fr) 2.3fr;border:1px solid #8479a3;background:white}.settings{padding:24px;background:#ded8f7}.settings output{display:block;font-size:4.5rem;line-height:1.2}input{width:100%;accent-color:#463380}.map{padding:24px;background-image:radial-gradient(#d4cde3 1px, transparent 1px);background-size:14px 14px}h2{font-weight:400;margin:0}ul{padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(98px,1fr));gap:9px;list-style:none}li{padding:12px;border:1px solid #968ca9;background:#fff;font:1rem/1.8 monospace}small{display:block;font-family:system-ui}.create{border:2px dashed #50358e;background:#eee6ff}.remove{background:#fbe3de;border-color:#aa6762}button{background:#463380;color:white;border:0;padding:12px 18px;font:inherit}button:disabled{background:#605b6c;color:white;opacity:.72}footer{max-width:68ch}a{color:#473a8b}@media(max-width:620px){.sheet{grid-template-columns:1fr}.settings,.map{padding:16px}}
+
+
+/* Reset proposed capacity to the last applied inventory */
+#slots li{font-variant-numeric:tabular-nums}#current{font-weight:bold}#revert{margin-top:.75rem;background:transparent;color:inherit;border:1px solid currentColor}#desired{min-height:2rem}#summary{line-height:1.6}
+:where(h1,h2,h3){text-wrap:balance}
+:where(button,summary,a,input,textarea,select):focus-visible{outline:3px solid currentColor;outline-offset:3px}
+:where(button,select,summary){cursor:pointer}
+:where(button:disabled,select:disabled){cursor:default}
+@media(max-width:40rem){main,fieldset,section,article,form,form>*{min-width:0}h1,h2,h3,p,li,dd{overflow-wrap:anywhere}input:not([type=checkbox]):not([type=radio]),textarea,select{font-size:16px;max-width:100%}button,summary{min-height:44px}}
+@media(prefers-reduced-motion:no-preference){button:not(:disabled){transition:filter .16s ease,box-shadow .16s ease}button:not(:disabled):hover{filter:brightness(1.08);box-shadow:0 2px 7px #0002}}

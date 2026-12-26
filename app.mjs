@@ -24,3 +24,17 @@ select('apply').addEventListener('click', () => {
   draw();
 });
 draw();
+
+const revert=document.createElement('button');
+revert.id='revert';
+revert.type='button';
+revert.textContent='Discard preview';
+select('apply').after(revert);
+revert.onclick=()=>{
+ select('desired').value=String(current);
+ draw();
+ select('desired').focus();
+};
+const reflect=()=>{revert.disabled=select('apply').disabled;};
+new MutationObserver(reflect).observe(select('apply'),{attributes:true,attributeFilter:['disabled']});
+reflect();
